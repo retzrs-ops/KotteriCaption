@@ -123,6 +123,10 @@
 
 <section id="first">
   <h2>最初の 1 つを出すまで</h2>
+  <figure class="shot">
+    <img src="images/flow-first.svg" alt="最初の 1 つを出すまでの流れの図。ドックを出す、追加を押す、文字を打つ、プレビューで動かす、の 4 コマ。" loading="lazy">
+    <figcaption>図（実際の画面とは細部が違います）。4 つの手順を順に並べました。</figcaption>
+  </figure>
   <ol class="steps">
     <li>
       <strong>OBS の上のメニュー「ドック」から「こってりキャプション」を選び、ドックを出します。</strong>
@@ -141,11 +145,23 @@
     </li>
   </ol>
   <p class="small">ソースの「＋」から「こってりキャプション」を選んで足すこともできます。足したものは、ドックにも出ます。</p>
+  <figure class="shot">
+    <img src="images/obs-where.svg" alt="OBS で押す場所の図。左は上のメニュー「ドック」から「こってりキャプション」、右はソースの「＋」から「こってりキャプション」を選ぶ。" loading="lazy">
+    <figcaption>図（実際の画面とは細部が違います）。OBS の画面をまねた簡略な図です。</figcaption>
+  </figure>
+  <ul class="feat">
+    <li><strong>メニュー「ドック」→「こってりキャプション」</strong>：ドックが開きます。一度閉じても、同じ所から出せます。</li>
+    <li><strong>ソースの「＋」→「こってりキャプション」</strong>：今のシーンにキャプションが 1 つ足され、ドックにも枠が出ます。</li>
+  </ul>
 </section>
 
 <section id="dock">
   <h2>ドックの見方</h2>
   <p>キャプション 1 つにつき、ドックに 1 つの枠が出ます。</p>
+  <figure class="shot">
+    <img src="images/dock-layout.svg" alt="ドックの 1 つの枠の図。上に［＋ キャプションを追加］、枠の中は、名前、文字欄、［表示］［設定］、跳ね、まとめて／波、注記の順。番号は下の説明と同じ。" loading="lazy">
+    <figcaption>図（実際の画面とは細部が違います）。番号は、下の説明の順番とそろえています。</figcaption>
+  </figure>
   <ul class="feat">
     <li><strong>名前</strong>：枠の上に出ます。OBS のソースの名前です。</li>
     <li><strong>文字欄</strong>：出す文字です。打つのをやめると反映されます。<code>Ctrl</code> + <code>Enter</code> ですぐ反映します。改行もできます。</li>
@@ -153,6 +169,16 @@
     <li><strong>跳ね　止め／別々／同期</strong>：跳ねの切り替えです。「止め」は跳ねません。違いは<a href="#pop">跳ねの使い方</a>を見てください。</li>
     <li><strong>まとめて／波（1文字ずつ）</strong>：跳ね方です。「まとめて」は全体がいっしょに、「波」は 1 文字ずつ順に跳ねます。</li>
     <li><strong>［設定］</strong>：そのキャプションのプロパティ（設定の窓）を開きます。</li>
+  </ul>
+  <h3>状態による見え方の違い</h3>
+  <figure class="shot">
+    <img src="images/dock-states.svg" alt="ドックの状態の違いの図。［非表示］と［表示］の表記、「このシーンに無い」、5 つで追加が押せない時、跳ねの選び方。" loading="lazy">
+    <figcaption>図（実際の画面とは細部が違います）。</figcaption>
+  </figure>
+  <ul class="feat">
+    <li><strong>［非表示］を押す</strong>と、今のシーンでそのキャプションが隠れ、ボタンは［表示］に変わります。［表示］を押すと、また出ます。</li>
+    <li><strong>「このシーンに無い」</strong>と出た枠は、［表示］が押せません。そのシーンに足すか、シーンを切り替えます。</li>
+    <li><strong>［跳ね］と［まとめて／波］</strong>を選ぶと、すぐにそのキャプションの跳ねの設定が変わります（設定の窓の同じ項目と連動します）。</li>
   </ul>
   <div class="note">
     <strong>最大 5 つまで</strong>です。5 つ作ると「＋ キャプションを追加」は押せなくなります。6 つ目以降はドックに出ません。<br>
@@ -162,7 +188,11 @@
 
 <section id="look">
   <h2>見た目を変える</h2>
-  <p>ドックの［設定］を押すと、設定の窓が開きます。上から順に、次の項目があります。</p>
+  <p>ドックの［設定］を押すと、設定の窓が開きます。窓の項目は、次の図の順（上から、文字・字体・塗り・縁・影・余白・跳ね、いちばん下がテンプレート）に並んでいます。下の一覧は、項目ごとの説明です。</p>
+  <figure class="shot">
+    <img src="images/settings-window.svg" alt="設定の窓の項目の並びの図。上から、文字と行揃え、字体、塗り、縁、影、余白、跳ね、テンプレートの 8 つのまとまりに番号と説明を付けている。" loading="lazy">
+    <figcaption>図（実際の画面とは細部が違います）。点線の枠が 1 つのまとまりです。</figcaption>
+  </figure>
   <ul class="feat">
     <li><strong>テンプレート</strong>：一覧から選んで<strong>［テンプレートを当てる］</strong>を押すと、字体・太さ・塗り・縁・影・ツヤが、まとめてそのテンプレートの見た目になります。例は上の見本のとおりです。</li>
     <li><strong>字体</strong>：OBS の字体の窓で、字体と大きさを選びます。<strong>字体ファイル（省略可）</strong>に <code>.ttf</code> / <code>.otf</code> / <code>.ttc</code> を指定すると、そのファイルの字体を使います（指定があるときは、字体より優先されます）。</li>
@@ -174,6 +204,24 @@
     <li><strong>余白</strong>：文字のまわりのあきです（0 〜 200）。縁や影、跳ねで切れる時は、増やしてください。</li>
     <li><strong>行揃え</strong>：左／中央／右。<strong>改行</strong>は、文字欄で <code>Enter</code> を押します（複数行の欄です）。行揃えは、複数行のときに効きます。</li>
   </ul>
+  <h3>違いの見本</h3>
+  <p>同じ「キャプション」の文字で、設定を変えた時の違いです。縁の太さ・影・塗り・行揃えの項目で変えられます。</p>
+  <figure class="shot">
+    <img src="images/sample-stroke.png" alt="縁の見本。縁なし、内側だけ、2 重の縁の 3 つを並べた画像。" loading="lazy">
+    <figcaption>縁：内側の縁の太さと外側の縁の太さで決まります（太さ 0 で縁なし）。</figcaption>
+  </figure>
+  <figure class="shot">
+    <img src="images/sample-shadow.png" alt="影の見本。影なし、くっきり影、ぼかし影の 3 つを並べた画像。" loading="lazy">
+    <figcaption>影：「影」をオンにして、位置とぼかしで変えます（ぼかし 0 がくっきり影）。</figcaption>
+  </figure>
+  <figure class="shot">
+    <img src="images/sample-fill.png" alt="塗りの見本。1 色、グラデーション、グラデーションにツヤを足したものの 3 つを並べた画像。" loading="lazy">
+    <figcaption>塗り：「1色」か「グラデーション」を選び、ツヤをオンにすると光り方が付きます。</figcaption>
+  </figure>
+  <figure class="shot">
+    <img src="images/sample-align.png" alt="行揃えの見本。2 行の文字を、左、中央、右に揃えた 3 つを並べた画像。" loading="lazy">
+    <figcaption>行揃え：左／中央／右。複数行の時に、短いほうの行の位置が変わります。</figcaption>
+  </figure>
   <div class="note">
     <strong>テンプレートを当てても変わらない項目</strong>：文字、行揃え、字の大きさ、字の間隔、余白、跳ねの設定。<br>
     当てると、「字体ファイル」は空になり、「斜体」はオフになります。
@@ -196,6 +244,15 @@
       </ul>
     </li>
   </ul>
+  <h3>跳ね方の違い</h3>
+  <figure class="shot">
+    <img src="images/anim-all.webp" alt="「まとめて」の跳ね方を見せる動く絵。文字全体がいっしょに、少し大きくなって戻る。" loading="lazy" width="526" height="134">
+    <figcaption>まとめて：全体がいっしょに跳ねます（動く絵・くり返し）。</figcaption>
+  </figure>
+  <figure class="shot">
+    <img src="images/anim-wave.webp" alt="「波」の跳ね方を見せる動く絵。文字が 1 文字ずつ、左から順に上へ跳ねる。" loading="lazy" width="526" height="165">
+    <figcaption>波（1文字ずつ）：左から順に 1 文字ずつ跳ねます（動く絵・くり返し。ずれ 120、高さ 40、長さ 500）。</figcaption>
+  </figure>
 
   <h3>すぐ使える組み合わせ</h3>
   <ul class="feat">
@@ -203,6 +260,10 @@
     <li><strong>ゆっくり波を打たせる</strong>：跳ね方を「波」、1文字ごとのずれを <code>120</code>、波で跳ぶ高さを <code>40</code>、跳ねの長さを <code>500</code> にします。</li>
     <li><strong>目立たせず、ときどき知らせる</strong>：跳ね方は「まとめて」、間隔を <code>20</code>、大きさを <code>8</code> にします。</li>
   </ul>
+  <figure class="shot">
+    <img src="images/anim-sync.webp" alt="「5 つを順番に跳ねさせる」を見せる動く絵。同期にした 5 つが、ずらし 0、150、300、450、600 ミリ秒の順に、上から下へ跳ねる。" loading="lazy" width="614" height="560">
+    <figcaption>5 つを同期でずらした時の動きです（動く絵・くり返し）。上から順に、150 ミリ秒ずつおくれて跳ねます。</figcaption>
+  </figure>
 </section>
 
 <section id="faq">

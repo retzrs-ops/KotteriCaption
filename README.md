@@ -65,6 +65,10 @@ OBS Studio 用の、装飾した文字のキャプション（カウンター風
 - Windows 10 / 11（64bit）
 - OBS Studio 31 以降（動作確認: 32.2.2）
 
+## 開発者向け
+
+説明ページ（`docs/`）の絵は、`tools/render-docs/`（CMake の `render-docs` で素材を描き、`make_docs.py` で PNG・WebP に、`make_svgs.py` で SVG の図にします）で作っています。
+
 ## ライセンス
 
 [GPL-2.0 以降](LICENSE)。

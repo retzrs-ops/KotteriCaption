@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 640" width="820" height="640" font-family="Yu Gothic UI, Meiryo UI, Hiragino Sans, sans-serif" role="img" aria-label="ドックの状態の違い。［非表示］と［表示］の表記、「このシーンに無い」、5つで追加が押せない時、跳ねの選び方。">
+<rect width="820" height="640" fill="#1f2226"/>
+<text x="14" y="28" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">出ている時：［非表示］と書かれる</text>
+<rect x="14" y="36" width="380" height="130" rx="3" fill="#2d3237" stroke="#4a5159" stroke-width="1"/>
+<text x="24" y="58" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">キャプション 1</text>
+<rect x="22" y="66" width="364" height="28" rx="2" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<rect x="22" y="104" width="52" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="48.0" y="122.0" font-size="13" fill="#e8eaec" text-anchor="middle" font-weight="normal">非表示</text>
+<rect x="80" y="104" width="46" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="103.0" y="122.0" font-size="13" fill="#e8eaec" text-anchor="middle" font-weight="normal">設定</text>
+<rect x="132" y="104" width="92" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="140" y="122.0" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ね 止め</text>
+<path d="M208 114.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<rect x="230" y="104" width="80" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="238" y="122.0" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">まとめて</text>
+<path d="M294 114.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="414" y="28" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">隠れている時：［表示］と書かれる</text>
+<rect x="414" y="36" width="380" height="130" rx="3" fill="#2d3237" stroke="#4a5159" stroke-width="1"/>
+<text x="424" y="58" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">キャプション 1</text>
+<rect x="422" y="66" width="364" height="28" rx="2" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<rect x="422" y="104" width="52" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="448.0" y="122.0" font-size="13" fill="#e8eaec" text-anchor="middle" font-weight="normal">表示</text>
+<rect x="480" y="104" width="46" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="503.0" y="122.0" font-size="13" fill="#e8eaec" text-anchor="middle" font-weight="normal">設定</text>
+<rect x="532" y="104" width="92" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="540" y="122.0" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ね 止め</text>
+<path d="M608 114.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<rect x="630" y="104" width="80" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="638" y="122.0" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">まとめて</text>
+<path d="M694 114.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="14" y="228" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">今のシーンに無い時：［表示］は押せない</text>
+<rect x="14" y="236" width="380" height="130" rx="3" fill="#2d3237" stroke="#4a5159" stroke-width="1"/>
+<text x="24" y="258" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">キャプション 1</text>
+<rect x="22" y="266" width="364" height="28" rx="2" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<rect x="22" y="304" width="52" height="26" rx="4" fill="#33383d" stroke="#3a4046" stroke-width="1"/>
+<text x="48.0" y="322.0" font-size="13" fill="#6d757d" text-anchor="middle" font-weight="normal">表示</text>
+<rect x="80" y="304" width="46" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="103.0" y="322.0" font-size="13" fill="#e8eaec" text-anchor="middle" font-weight="normal">設定</text>
+<rect x="132" y="304" width="92" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="140" y="322.0" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ね 止め</text>
+<path d="M208 314.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<rect x="230" y="304" width="80" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="238" y="322.0" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">まとめて</text>
+<path d="M294 314.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="316" y="316" font-size="11" fill="#9aa5b0" text-anchor="start" font-weight="normal">このシーンに</text>
+<text x="316" y="329" font-size="11" fill="#9aa5b0" text-anchor="start" font-weight="normal">無い</text>
+<text x="414" y="228" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">5つになった時：［＋ キャプションを追加］が押せない</text>
+<rect x="414" y="236" width="380" height="150" rx="3" fill="#2d3237" stroke="#4a5159" stroke-width="1"/>
+<rect x="424" y="246" width="170" height="26" rx="4" fill="#33383d" stroke="#3a4046" stroke-width="1"/>
+<text x="509.0" y="264.0" font-size="13" fill="#6d757d" text-anchor="middle" font-weight="normal">＋ キャプションを追加</text>
+<rect x="424" y="284" width="66" height="90" rx="3" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<text x="457" y="334" font-size="13" fill="#9aa5b0" text-anchor="middle" font-weight="normal">枠 1</text>
+<rect x="496" y="284" width="66" height="90" rx="3" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<text x="529" y="334" font-size="13" fill="#9aa5b0" text-anchor="middle" font-weight="normal">枠 2</text>
+<rect x="568" y="284" width="66" height="90" rx="3" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<text x="601" y="334" font-size="13" fill="#9aa5b0" text-anchor="middle" font-weight="normal">枠 3</text>
+<rect x="640" y="284" width="66" height="90" rx="3" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<text x="673" y="334" font-size="13" fill="#9aa5b0" text-anchor="middle" font-weight="normal">枠 4</text>
+<rect x="712" y="284" width="66" height="90" rx="3" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<text x="745" y="334" font-size="13" fill="#9aa5b0" text-anchor="middle" font-weight="normal">枠 5</text>
+<text x="14" y="408" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ねを選ぶ：［跳ね］は 止め／別々／同期、その右は まとめて／波</text>
+<rect x="14" y="416" width="380" height="210" rx="3" fill="#2d3237" stroke="#4a5159" stroke-width="1"/>
+<rect x="24" y="426" width="120" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="32" y="444.0" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ね 同期</text>
+<path d="M128 436.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<rect x="156" y="426" width="140" height="26" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="164" y="444.0" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">波（1文字ずつ）</text>
+<path d="M280 436.0 l5 6 l5 -6 z" fill="#e8eaec"/>
+<rect x="24" y="456" width="120" height="26" rx="0" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="32" y="474" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ね 止め</text>
+<rect x="24" y="482" width="120" height="26" rx="0" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="32" y="500" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ね 別々</text>
+<rect x="24" y="508" width="120" height="26" rx="0" fill="#5aa2ff" stroke="#5d656e" stroke-width="1"/>
+<text x="32" y="526" font-size="13" fill="#0b1522" text-anchor="start" font-weight="normal">跳ね 同期</text>
+<rect x="156" y="456" width="140" height="26" rx="0" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="164" y="474" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">まとめて</text>
+<rect x="156" y="482" width="140" height="26" rx="0" fill="#5aa2ff" stroke="#5d656e" stroke-width="1"/>
+<text x="164" y="500" font-size="13" fill="#0b1522" text-anchor="start" font-weight="normal">波（1文字ずつ）</text>
+<text x="24" y="584" font-size="12" fill="#9aa5b0" text-anchor="start" font-weight="normal">「止め」を選ぶと跳ねません。</text>
+<text x="24" y="602" font-size="12" fill="#9aa5b0" text-anchor="start" font-weight="normal">別々／同期の違いは「跳ねの使い方」へ。</text>
+<text x="414" y="494" font-size="13" fill="#9aa5b0" text-anchor="start" font-weight="normal">選ぶとすぐに、そのキャプションの</text>
+<text x="414" y="516" font-size="13" fill="#9aa5b0" text-anchor="start" font-weight="normal">跳ねの設定（定期的に跳ねる・跳ねの時計・</text>
+<text x="414" y="538" font-size="13" fill="#9aa5b0" text-anchor="start" font-weight="normal">跳ね方）が書き換わります。</text>
+</svg>

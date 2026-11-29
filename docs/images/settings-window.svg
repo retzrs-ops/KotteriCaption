@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 1278" width="830" height="1278" font-family="Yu Gothic UI, Meiryo UI, Hiragino Sans, sans-serif" role="img" aria-label="設定の窓の項目の並び。上から、文字と行揃え、字体、塗り、縁、影、余白、跳ね、テンプレートの8つのまとまりに、番号と説明を付けた図。">
+<rect width="830" height="1278" fill="#1f2226"/>
+<rect x="24" y="10" width="470" height="1258" rx="6" fill="#2d3237" stroke="#4a5159" stroke-width="1"/>
+<text x="38" y="34" font-size="13" fill="#9aa5b0" text-anchor="start" font-weight="normal">設定の窓（上から順に並ぶ）</text>
+<rect x="32" y="46" width="454" height="90" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="58" r="11" fill="#e8a33d"/>
+<text x="20" y="63" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">1</text>
+<text x="42" y="68" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">文字</text>
+<rect x="244" y="52" width="220" height="22" rx="2" fill="#16181b" stroke="#4a5159" stroke-width="1"/>
+<text x="250" y="68" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">こんにちは</text>
+<text x="42" y="94" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">行揃え</text>
+<rect x="244" y="78" width="220" height="22" rx="2" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="94" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">中央</text>
+<path d="M448 87 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="518" y="66" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">1　文字と行揃え</text>
+<text x="518" y="88" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">表示する文字（改行できます）と、複数行の時の</text>
+<text x="518" y="108" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">行揃え。</text>
+<rect x="32" y="150" width="454" height="138" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="162" r="11" fill="#e8a33d"/>
+<text x="20" y="167" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">2</text>
+<text x="42" y="172" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">字体</text>
+<rect x="244" y="156" width="220" height="22" rx="2" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="172" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">字体を選択…</text>
+<text x="42" y="198" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">字体ファイル（省略可）</text>
+<rect x="244" y="182" width="220" height="22" rx="2" fill="#16181b" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="198" font-size="12" fill="#9aa5b0" text-anchor="start" font-weight="normal">（空）</text>
+<text x="42" y="224" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">太さ</text>
+<rect x="244" y="208" width="220" height="22" rx="2" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="224" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">標準（400）</text>
+<path d="M448 217 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="42" y="250" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">斜体</text>
+<rect x="244" y="237" width="16" height="16" rx="2" fill="#16181b" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="276" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">字の間隔</text>
+<line x1="244" y1="271" x2="414" y2="271" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="271" r="6" fill="#5aa2ff"/>
+<text x="458" y="276" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">0</text>
+<text x="518" y="170" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">2　字体</text>
+<text x="518" y="192" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">字体・太さ・斜体・字の間隔。字体ファイルを指</text>
+<text x="518" y="212" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">定すると、そちらが優先されます。</text>
+<rect x="32" y="302" width="454" height="190" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="314" r="11" fill="#e8a33d"/>
+<text x="20" y="319" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">3</text>
+<text x="42" y="324" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">塗り</text>
+<rect x="244" y="308" width="220" height="22" rx="2" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="324" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">1色</text>
+<path d="M448 317 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="42" y="350" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">色1</text>
+<rect x="244" y="336" width="44" height="18" rx="2" fill="#ffe81a" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="376" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">色2</text>
+<rect x="244" y="362" width="44" height="18" rx="2" fill="#ffb300" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="402" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">色3</text>
+<rect x="244" y="388" width="44" height="18" rx="2" fill="#ff6a00" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="428" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">3色にする</text>
+<rect x="244" y="415" width="16" height="16" rx="2" fill="#16181b" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="454" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">グラデーションの向き</text>
+<line x1="244" y1="449" x2="414" y2="449" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="449" r="6" fill="#5aa2ff"/>
+<text x="458" y="454" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">0</text>
+<text x="42" y="480" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">ツヤ</text>
+<rect x="244" y="467" width="16" height="16" rx="2" fill="#16181b" stroke="#8a949e" stroke-width="1"/>
+<text x="518" y="322" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">3　塗り</text>
+<text x="518" y="344" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">文字の色。「グラデーション」なら向きを決め、</text>
+<text x="518" y="364" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">ツヤで光り方を足せます。</text>
+<rect x="32" y="506" width="454" height="112" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="518" r="11" fill="#e8a33d"/>
+<text x="20" y="523" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">4</text>
+<text x="42" y="528" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">内側の縁の太さ</text>
+<line x1="244" y1="523" x2="414" y2="523" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="523" r="6" fill="#5aa2ff"/>
+<text x="458" y="528" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">5</text>
+<text x="42" y="554" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">内側の縁の色</text>
+<rect x="244" y="540" width="44" height="18" rx="2" fill="#1e1e1e" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="580" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">外側の縁の太さ</text>
+<line x1="244" y1="575" x2="414" y2="575" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="575" r="6" fill="#5aa2ff"/>
+<text x="458" y="580" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">0</text>
+<text x="42" y="606" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">外側の縁の色</text>
+<rect x="244" y="592" width="44" height="18" rx="2" fill="#ffffff" stroke="#8a949e" stroke-width="1"/>
+<text x="518" y="526" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">4　縁（2重）</text>
+<text x="518" y="548" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">内側と外側の縁。太さ 0 でその縁はなしです</text>
+<text x="518" y="568" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">。</text>
+<rect x="32" y="632" width="454" height="138" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="644" r="11" fill="#e8a33d"/>
+<text x="20" y="649" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">5</text>
+<text x="42" y="654" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">影</text>
+<rect x="244" y="641" width="16" height="16" rx="2" fill="#16181b" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="680" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">影の横位置</text>
+<line x1="244" y1="675" x2="414" y2="675" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="675" r="6" fill="#5aa2ff"/>
+<text x="458" y="680" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">4</text>
+<text x="42" y="706" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">影の縦位置</text>
+<line x1="244" y1="701" x2="414" y2="701" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="701" r="6" fill="#5aa2ff"/>
+<text x="458" y="706" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">4</text>
+<text x="42" y="732" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">影のぼかし</text>
+<line x1="244" y1="727" x2="414" y2="727" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="727" r="6" fill="#5aa2ff"/>
+<text x="458" y="732" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">0</text>
+<text x="42" y="758" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">影の色</text>
+<rect x="244" y="744" width="44" height="18" rx="2" fill="#000000" stroke="#8a949e" stroke-width="1"/>
+<text x="518" y="652" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">5　影</text>
+<text x="518" y="674" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">「影」をオンにすると、位置・ぼかし・色が効き</text>
+<text x="518" y="694" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">ます。</text>
+<rect x="32" y="784" width="454" height="90" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="796" r="11" fill="#e8a33d"/>
+<text x="20" y="801" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">6</text>
+<text x="42" y="806" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">余白</text>
+<line x1="244" y1="801" x2="414" y2="801" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="801" r="6" fill="#5aa2ff"/>
+<text x="458" y="806" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">10</text>
+<text x="518" y="804" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">6　余白</text>
+<text x="518" y="826" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">文字のまわりのあき。縁・影・跳ねで切れる時は</text>
+<text x="518" y="846" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">増やします。</text>
+<rect x="32" y="888" width="454" height="242" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="900" r="11" fill="#e8a33d"/>
+<text x="20" y="905" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">7</text>
+<text x="42" y="910" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">定期的に跳ねる</text>
+<rect x="244" y="897" width="16" height="16" rx="2" fill="#16181b" stroke="#8a949e" stroke-width="1"/>
+<text x="42" y="936" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ねの時計</text>
+<rect x="244" y="920" width="220" height="22" rx="2" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="936" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">別々</text>
+<path d="M448 929 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="42" y="962" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ねる間隔（秒）</text>
+<line x1="244" y1="957" x2="414" y2="957" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="957" r="6" fill="#5aa2ff"/>
+<text x="458" y="962" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">5</text>
+<text x="42" y="988" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">拍からのずらし（ミリ秒）</text>
+<line x1="244" y1="983" x2="414" y2="983" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="983" r="6" fill="#5aa2ff"/>
+<text x="458" y="988" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">0</text>
+<text x="42" y="1014" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ねの大きさ（％）</text>
+<line x1="244" y1="1009" x2="414" y2="1009" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="1009" r="6" fill="#5aa2ff"/>
+<text x="458" y="1014" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">12</text>
+<text x="42" y="1040" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ねの長さ（ミリ秒）</text>
+<line x1="244" y1="1035" x2="414" y2="1035" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="1035" r="6" fill="#5aa2ff"/>
+<text x="458" y="1040" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">280</text>
+<text x="42" y="1066" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">跳ね方</text>
+<rect x="244" y="1050" width="220" height="22" rx="2" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="1066" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">まとめて</text>
+<path d="M448 1059 l5 6 l5 -6 z" fill="#e8eaec"/>
+<text x="42" y="1092" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">1文字ごとのずれ（ミリ秒）</text>
+<line x1="244" y1="1087" x2="414" y2="1087" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="1087" r="6" fill="#5aa2ff"/>
+<text x="458" y="1092" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">60</text>
+<text x="42" y="1118" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">波で跳ぶ高さ（字の高さの％）</text>
+<line x1="244" y1="1113" x2="414" y2="1113" stroke="#6d757d" stroke-width="3"/>
+<circle cx="278" cy="1113" r="6" fill="#5aa2ff"/>
+<text x="458" y="1118" font-size="12" fill="#9aa5b0" text-anchor="end" font-weight="normal">25</text>
+<text x="518" y="908" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">7　跳ね</text>
+<text x="518" y="930" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">「定期的に跳ねる」をオンにすると、下の項目が</text>
+<text x="518" y="950" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">効きます。波の時だけ、最後の2つが効きます。</text>
+<rect x="32" y="1144" width="454" height="110" rx="4" fill="none" stroke="#e8a33d" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="20" cy="1156" r="11" fill="#e8a33d"/>
+<text x="20" y="1161" font-size="14" fill="#1a1204" text-anchor="middle" font-weight="bold">8</text>
+<text x="42" y="1166" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">テンプレート</text>
+<rect x="244" y="1150" width="220" height="22" rx="2" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="250" y="1166" font-size="12" fill="#e8eaec" text-anchor="start" font-weight="normal">こってり標準（今の再現）</text>
+<path d="M448 1159 l5 6 l5 -6 z" fill="#e8eaec"/>
+<rect x="244" y="1176" width="220" height="22" rx="4" fill="#4a5159" stroke="#5d656e" stroke-width="1"/>
+<text x="354.0" y="1192.0" font-size="12" fill="#e8eaec" text-anchor="middle" font-weight="normal">テンプレートを当てる</text>
+<text x="518" y="1164" font-size="15" fill="#e8a33d" text-anchor="start" font-weight="bold">8　テンプレート</text>
+<text x="518" y="1186" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">一覧から選んで［テンプレートを当てる］を押す</text>
+<text x="518" y="1206" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">と、見た目がまとめて変わります。一番下にあり</text>
+<text x="518" y="1226" font-size="13" fill="#e8eaec" text-anchor="start" font-weight="normal">ます。</text>
+</svg>

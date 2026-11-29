@@ -77,4 +77,20 @@ if(ENABLE_QT)
       COMMAND ${CMAKE_COMMAND} -E copy_if_different "${_qt_root}/plugins/platforms/qwindows.dll" "$<TARGET_FILE_DIR:render-test>/platforms"
     )
   endif()
+  # 説明ページの絵の素材を描く exe（tools/render-docs/make_docs.py が使う）
+  add_executable(render-docs tools/render-docs/main.cpp src/renderer.cpp src/renderer.h src/pop.h)
+  target_link_libraries(render-docs PRIVATE Qt6::Core Qt6::Gui)
+  set_target_properties(render-docs PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON AUTOMOC OFF)
+  if(MSVC)
+    target_compile_options(render-docs PRIVATE /utf-8)
+  endif()
+  if(WIN32)
+    add_custom_command(
+      TARGET render-docs
+      POST_BUILD
+      COMMAND ${CMAKE_COMMAND} -E copy_if_different "${_qt_bin}/Qt6Core.dll" "${_qt_bin}/Qt6Gui.dll" "$<TARGET_FILE_DIR:render-docs>"
+      COMMAND ${CMAKE_COMMAND} -E make_directory "$<TARGET_FILE_DIR:render-docs>/platforms"
+      COMMAND ${CMAKE_COMMAND} -E copy_if_different "${_qt_root}/plugins/platforms/qwindows.dll" "$<TARGET_FILE_DIR:render-docs>/platforms"
+    )
+  endif()
 endif()
