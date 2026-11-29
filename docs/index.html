@@ -33,6 +33,7 @@
   a.button:hover { filter: brightness(1.08); }
   p.small { font-size: 0.9rem; color: var(--muted); margin: 8px 0 0; }
   section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin: 24px 0; }
+  section h3 { margin: 20px 0 8px; font-size: 1.1rem; }
   section h2 { margin: 0 0 12px; font-size: 1.35rem; }
   ol.steps { padding-left: 1.4em; margin: 0; }
   ol.steps > li { margin: 18px 0; }
@@ -68,6 +69,17 @@
   <a class="button" href="https://github.com/retzrs-ops/KotteriCaption/releases/latest">ダウンロードページを開く</a>
   <p class="small">Windows 10 / 11 ・ OBS Studio 31 以降 ・ 無料 ・ 管理者権限は不要</p>
 </header>
+
+<section id="toc">
+  <h2>もくじ</h2>
+  <ul class="feat">
+    <li><a href="#first">最初の 1 つを出すまで</a></li>
+    <li><a href="#dock">ドックの見方</a></li>
+    <li><a href="#look">見た目を変える</a></li>
+    <li><a href="#pop">跳ねの使い方</a></li>
+    <li><a href="#faq">よくある質問</a></li>
+  </ul>
+</section>
 
 <section>
   <h2>テンプレート 16 種</h2>
@@ -109,21 +121,119 @@
   </ol>
 </section>
 
-<section>
-  <h2>使い方</h2>
+<section id="first">
+  <h2>最初の 1 つを出すまで</h2>
   <ol class="steps">
     <li>
-      <strong>OBS を起動して、ソースの「＋」から「こってりキャプション」を選びます。</strong>
+      <strong>OBS の上のメニュー「ドック」から「こってりキャプション」を選び、ドックを出します。</strong>
     </li>
     <li>
-      <strong>上のメニューの「ドック」から「こってりキャプション」を開き、「＋ キャプションを追加」を押します。</strong>
-      各行の「表示」「非表示」で出し入れし、「設定」から文字やテンプレートを変えます。
+      <strong>ドックの「＋ キャプションを追加」を押します。</strong><br>
+      今開いているシーンに、「キャプション 1」という名前のキャプションが入ります。
     </li>
     <li>
-      <strong>跳ねを使うなら、ドックの「跳ね」で「別々」か「同期」を選びます。</strong>
-      間隔・ずらし・大きさ・跳ね方は、ソースのプロパティで細かく決められます。
+      <strong>文字欄に、出したい文字を打ちます。</strong><br>
+      打つのをやめて少しすると、画面に反映されます。すぐ反映したい時は <code>Ctrl</code> + <code>Enter</code> を押します。
+    </li>
+    <li>
+      <strong>OBS のプレビューで、位置と大きさを動かします。</strong><br>
+      ほかのソースと同じです。キャプションをドラッグして動かし、角をドラッグして大きさを変えます。
     </li>
   </ol>
+  <p class="small">ソースの「＋」から「こってりキャプション」を選んで足すこともできます。足したものは、ドックにも出ます。</p>
+</section>
+
+<section id="dock">
+  <h2>ドックの見方</h2>
+  <p>キャプション 1 つにつき、ドックに 1 つの枠が出ます。</p>
+  <ul class="feat">
+    <li><strong>名前</strong>：枠の上に出ます。OBS のソースの名前です。</li>
+    <li><strong>文字欄</strong>：出す文字です。打つのをやめると反映されます。<code>Ctrl</code> + <code>Enter</code> ですぐ反映します。改行もできます。</li>
+    <li><strong>［表示］／［非表示］</strong>：今のシーンでの出し入れです。出ている時は「非表示」、隠れている時は「表示」と書かれます。</li>
+    <li><strong>跳ね　止め／別々／同期</strong>：跳ねの切り替えです。「止め」は跳ねません。違いは<a href="#pop">跳ねの使い方</a>を見てください。</li>
+    <li><strong>まとめて／波（1文字ずつ）</strong>：跳ね方です。「まとめて」は全体がいっしょに、「波」は 1 文字ずつ順に跳ねます。</li>
+    <li><strong>［設定］</strong>：そのキャプションのプロパティ（設定の窓）を開きます。</li>
+  </ul>
+  <div class="note">
+    <strong>最大 5 つまで</strong>です。5 つ作ると「＋ キャプションを追加」は押せなくなります。6 つ目以降はドックに出ません。<br>
+    <strong>［表示］が押せるのは、今のシーンにあるキャプションだけ</strong>です。別のシーンにあるものは、枠に「このシーンに無い」と出て、押せません。
+  </div>
+</section>
+
+<section id="look">
+  <h2>見た目を変える</h2>
+  <p>ドックの［設定］を押すと、設定の窓が開きます。上から順に、次の項目があります。</p>
+  <ul class="feat">
+    <li><strong>テンプレート</strong>：一覧から選んで<strong>［テンプレートを当てる］</strong>を押すと、字体・太さ・塗り・縁・影・ツヤが、まとめてそのテンプレートの見た目になります。例は上の見本のとおりです。</li>
+    <li><strong>字体</strong>：OBS の字体の窓で、字体と大きさを選びます。<strong>字体ファイル（省略可）</strong>に <code>.ttf</code> / <code>.otf</code> / <code>.ttc</code> を指定すると、そのファイルの字体を使います（指定があるときは、字体より優先されます）。</li>
+    <li><strong>太さ</strong>：標準（400）／太字（700）／極太（900）。<strong>斜体</strong>のチェックもあります。</li>
+    <li><strong>字の間隔</strong>：−20 〜 40（0 が標準）。</li>
+    <li><strong>塗り</strong>：「1色」か「グラデーション」。色は 色1・色2・色3 で、「3色にする」で 3 色目も使います。「グラデーションの向き」は 0 〜 359 度です。<strong>ツヤ</strong>をオンにすると、つやのある光り方が付きます。</li>
+    <li><strong>縁（2 重）</strong>：「内側の縁」と「外側の縁」を、それぞれ太さ（0 〜 30）と色で決めます。太さ 0 で、その縁はなしです。</li>
+    <li><strong>影</strong>：「影」をオンにすると、「影の横位置」「影の縦位置」（−60 〜 60）、「影のぼかし」（0 〜 60）、「影の色」が効きます。</li>
+    <li><strong>余白</strong>：文字のまわりのあきです（0 〜 200）。縁や影、跳ねで切れる時は、増やしてください。</li>
+    <li><strong>行揃え</strong>：左／中央／右。<strong>改行</strong>は、文字欄で <code>Enter</code> を押します（複数行の欄です）。行揃えは、複数行のときに効きます。</li>
+  </ul>
+  <div class="note">
+    <strong>テンプレートを当てても変わらない項目</strong>：文字、行揃え、字の大きさ、字の間隔、余白、跳ねの設定。<br>
+    当てると、「字体ファイル」は空になり、「斜体」はオフになります。
+  </div>
+</section>
+
+<section id="pop">
+  <h2>跳ねの使い方</h2>
+  <p>設定の窓で「定期的に跳ねる」をオンにします。ドックの「跳ね」を「別々」か「同期」にしても、同じです（「止め」でオフ）。</p>
+  <ul class="feat">
+    <li><strong>跳ねの時計</strong>：<strong>別々</strong>は、そのキャプションが自分の時計で跳ねます（設定を変えた時から数えます）。<strong>同期</strong>は OBS 全体の時計に合わせるので、同じ間隔のキャプションは同じ時に跳ねます。</li>
+    <li><strong>跳ねる間隔（秒）</strong>：0.5 〜 60（既定 5）。</li>
+    <li><strong>拍からのずらし（ミリ秒）</strong>：0 〜 10000（既定 0）。「同期」の時に、キャプションごとに跳ぶ時をずらせます。</li>
+    <li><strong>跳ねの大きさ（％）</strong>：2 〜 60（既定 12）。</li>
+    <li><strong>跳ねの長さ（ミリ秒）</strong>：150 〜 1500（既定 280）。</li>
+    <li><strong>跳ね方</strong>：「まとめて」か「波（1文字ずつ）」。波のときだけ、次の 2 つが効きます。
+      <ul>
+        <li><strong>1文字ごとのずれ（ミリ秒）</strong>：10 〜 300（既定 60）。大きいほど、波がゆっくり進みます。</li>
+        <li><strong>波で跳ぶ高さ（字の高さの％）</strong>：0 〜 80（既定 25）。</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>すぐ使える組み合わせ</h3>
+  <ul class="feat">
+    <li><strong>5 つを順番に跳ねさせる</strong>：5 つとも「同期」にし、間隔をそろえます（例：5 秒）。「拍からのずらし」を、1 つ目から順に <code>0</code> / <code>150</code> / <code>300</code> / <code>450</code> / <code>600</code> にします。上から順に、150 ミリ秒ずつおくれて跳ねます。</li>
+    <li><strong>ゆっくり波を打たせる</strong>：跳ね方を「波」、1文字ごとのずれを <code>120</code>、波で跳ぶ高さを <code>40</code>、跳ねの長さを <code>500</code> にします。</li>
+    <li><strong>目立たせず、ときどき知らせる</strong>：跳ね方は「まとめて」、間隔を <code>20</code>、大きさを <code>8</code> にします。</li>
+  </ul>
+</section>
+
+<section id="faq">
+  <h2>よくある質問</h2>
+  <details>
+    <summary>ドックが見当たらない</summary>
+    <p>OBS の上のメニュー「ドック」の中に「こってりキャプション」があります。名前が出ない時は、インストールのあとに OBS を起動し直したか確かめてください。ドックを一度閉じた時も、同じメニューから出せます。</p>
+  </details>
+  <details>
+    <summary>［表示］が押せない</summary>
+    <p>そのキャプションが、今のシーンに入っていません。枠に「このシーンに無い」と出ます。シーンを切り替えるか、ソースの「＋」から、そのシーンに足してください。スタジオモードでは、プレビュー側のシーンが対象です。</p>
+  </details>
+  <details>
+    <summary>文字が出ない</summary>
+    <p>次を順に確かめてください。</p>
+    <ul class="feat">
+      <li>枠の［表示］／［非表示］が、「非表示」と書かれている（＝出ている）状態か。</li>
+      <li>文字欄が空になっていないか。</li>
+      <li>OBS のプレビューの外や、ほかのソースの下に隠れていないか。</li>
+      <li>塗りの色が、背景と同じになっていないか。</li>
+      <li>跳ね・影・縁で切れる時は、「余白」を増やす。</li>
+    </ul>
+  </details>
+  <details>
+    <summary>OBS を開き直したら、どうなりますか</summary>
+    <p>キャプションの文字・見た目・跳ねは、ソースの設定として OBS に保存されるので、そのまま残ります。ドックも開き直すと、今あるキャプションの枠が出ます。</p>
+  </details>
+  <details>
+    <summary>アンインストールするには</summary>
+    <p>OBS を終了してから、Windows の「設定」→「アプリ」→「インストールされているアプリ」で「こってりキャプション」を選んで、アンインストールします。プラグインの入っていた場所は <code>C:\ProgramData\obs-studio\plugins\kotteri-caption</code> です。</p>
+  </details>
 </section>
 
 <section>
